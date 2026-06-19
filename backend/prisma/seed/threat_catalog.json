@@ -1,0 +1,98 @@
+[
+  {
+    "name": "Phishing",
+    "description": "Attempts to obtain sensitive information or deploy malware through deceptive electronic communications, typically email.",
+    "source": "MITRE_ATTACK",
+    "mitreTechniqueId": "T1566",
+    "defaultLikelihoodHint": 4,
+    "citationNote": "Verizon DBIR 2024: phishing remains the top initial access vector, involved in 31% of breaches"
+  },
+  {
+    "name": "Ransomware",
+    "description": "Malware that encrypts data and demands payment for decryption, often spread via phishing or exploited vulnerabilities.",
+    "source": "MITRE_ATTACK",
+    "mitreTechniqueId": "T1486",
+    "defaultLikelihoodHint": 3,
+    "citationNote": "ENISA Threat Landscape 2024: ransomware is the top malware threat; CISA KEV lists 100+ ransomware-associated CVEs"
+  },
+  {
+    "name": "Credential Theft",
+    "description": "Adversary steals account credentials through various means including password spraying, keylogging, or credential dumping.",
+    "source": "MITRE_ATTACK",
+    "mitreTechniqueId": "T1555",
+    "defaultLikelihoodHint": 4,
+    "citationNote": "Verizon DBIR 2024: 74% of breaches involve the human element including credential misuse"
+  },
+  {
+    "name": "Vulnerability Exploitation",
+    "description": "Adversary exploits a software vulnerability in an internet-facing or internal system to gain initial access or elevate privileges.",
+    "source": "MITRE_ATTACK",
+    "mitreTechniqueId": "T1190",
+    "defaultLikelihoodHint": 3,
+    "citationNote": "ENISA Threat Landscape 2024: exploits of public-facing applications remain a top initial access technique"
+  },
+  {
+    "name": "Insider Threat",
+    "description": "A current or former employee, contractor, or partner intentionally or accidentally misuses authorised access to negatively affect the organisation.",
+    "source": "OWASP",
+    "mitreTechniqueId": null,
+    "defaultLikelihoodHint": 2,
+    "citationNote": "OWASP Insider Threat guidance: impact can be severe due to legitimate access levels"
+  },
+  {
+    "name": "Data Exfiltration via Web Application",
+    "description": "Adversary exploits web application vulnerabilities such as SQL injection or XSS to extract sensitive data from backend databases.",
+    "source": "OWASP",
+    "mitreTechniqueId": "T1190",
+    "defaultLikelihoodHint": 3,
+    "citationNote": "OWASP Top 10 2021: A03 Injection, A07 XSS — common web app attack vectors"
+  },
+  {
+    "name": "Denial of Service",
+    "description": "Adversary overwhelms systems or networks to degrade or deny access to services, impacting availability.",
+    "source": "ENISA",
+    "mitreTechniqueId": "T1499",
+    "defaultLikelihoodHint": 2,
+    "citationNote": "ENISA Threat Landscape 2024: DDoS attacks continue to grow in volume and frequency"
+  },
+  {
+    "name": "Physical Theft of Equipment",
+    "description": "Unauthorised removal of organisational hardware such as laptops, servers, or mobile devices containing sensitive data.",
+    "source": "ENISA",
+    "mitreTechniqueId": null,
+    "defaultLikelihoodHint": 1,
+    "citationNote": "ENISA Threat Landscape 2024: physical theft remains a persistent threat for portable assets"
+  },
+  {
+    "name": "Supply Chain Compromise",
+    "description": "Adversary compromises a third-party product or service to infiltrate the target organisation's environment.",
+    "source": "MITRE_ATTACK",
+    "mitreTechniqueId": "T1195",
+    "defaultLikelihoodHint": 2,
+    "citationNote": "MITRE ATT&CK T1195: Supply Chain Compromise is a well-documented initial access vector"
+  },
+  {
+    "name": "Social Engineering",
+    "description": "Adversary manipulates individuals into performing actions or divulging confidential information through impersonation or pretexting.",
+    "source": "MITRE_ATTACK",
+    "mitreTechniqueId": "T1598",
+    "defaultLikelihoodHint": 3,
+    "citationNote": "Verizon DBIR 2024: social engineering attacks are involved in a significant proportion of breaches"
+  },
+  {
+    "name": "Unpatched Software",
+    "description": "Systems running outdated software with known vulnerabilities that adversaries can exploit.",
+    "source": "CUSTOM",
+    "mitreTechniqueId": null,
+    "defaultLikelihoodHint": 3,
+    "citationNote": "Common finding in vulnerability assessments; directly linked to CISA KEV catalog"
+  },
+  {
+    "name": "Weak Authentication Mechanisms",
+    "description": "Use of weak passwords, lack of MFA, or other inadequate authentication controls allowing unauthorised access.",
+    "source": "OWASP",
+    "mitreTechniqueId": "T1078",
+    "defaultLikelihoodHint": 3,
+    "citationNote": "OWASP Top 10 2021: A07 Identification and Authentication Failures"
+  }
+]

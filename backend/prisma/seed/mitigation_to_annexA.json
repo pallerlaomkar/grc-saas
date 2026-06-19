@@ -1,0 +1,182 @@
+[
+  {
+    "mitreMitigationId": "M1017",
+    "mitreMitigationName": "User Training",
+    "annexAClauses": ["A.6.3"],
+    "rationale": "MITRE M1017 explicitly covers security awareness training; A.6.3 is ISO 27001's awareness and training control."
+  },
+  {
+    "mitreMitigationId": "M1031",
+    "mitreMitigationName": "Network Intrusion Prevention",
+    "annexAClauses": ["A.8.20", "A.8.16"],
+    "rationale": "Network-layer detection and prevention maps to Networks Security (A.8.20) and Monitoring Activities (A.8.16)."
+  },
+  {
+    "mitreMitigationId": "M1051",
+    "mitreMitigationName": "Update Software",
+    "annexAClauses": ["A.8.8"],
+    "rationale": "Patch and update management is the direct subject of Management of Technical Vulnerabilities (A.8.8)."
+  },
+  {
+    "mitreMitigationId": "M1041",
+    "mitreMitigationName": "Encrypt Sensitive Information",
+    "annexAClauses": ["A.8.24"],
+    "rationale": "Direct match to Use of Cryptography (A.8.24) for protecting sensitive data at rest and in transit."
+  },
+  {
+    "mitreMitigationId": "M1018",
+    "mitreMitigationName": "User Account Management",
+    "annexAClauses": ["A.5.16", "A.5.18", "A.8.2"],
+    "rationale": "Identity lifecycle and access rights management map to Identity Management (A.5.16), Access Rights (A.5.18), and Privileged Access Rights (A.8.2)."
+  },
+  {
+    "mitreMitigationId": "M1026",
+    "mitreMitigationName": "Privileged Account Management",
+    "annexAClauses": ["A.8.2", "A.5.18"],
+    "rationale": "Privileged account controls directly correspond to Privileged Access Rights (A.8.2) and Access Rights (A.5.18)."
+  },
+  {
+    "mitreMitigationId": "M1047",
+    "mitreMitigationName": "Antivirus/Antimalware",
+    "annexAClauses": ["A.8.7"],
+    "rationale": "Protection Against Malware (A.8.7) is the direct ISO 27001 control for antivirus and antimalware measures."
+  },
+  {
+    "mitreMitigationId": "M1022",
+    "mitreMitigationName": "Restrict File and Directory Permissions",
+    "annexAClauses": ["A.8.3"],
+    "rationale": "Information Access Restriction (A.8.3) covers restricting access to files and directories based on need-to-know."
+  },
+  {
+    "mitreMitigationId": "M1037",
+    "mitreMitigationName": "Filter Network Traffic",
+    "annexAClauses": ["A.8.20", "A.8.22"],
+    "rationale": "Network traffic filtering maps to Networks Security (A.8.20) and Segregation of Networks (A.8.22)."
+  },
+  {
+    "mitreMitigationId": "M1030",
+    "mitreMitigationName": "Network Segmentation",
+    "annexAClauses": ["A.8.22"],
+    "rationale": "Segregation of Networks (A.8.22) is the direct ISO 27001 control for network segmentation."
+  },
+  {
+    "mitreMitigationId": "M1040",
+    "mitreMitigationName": "Behaviour Prevention on Endpoint",
+    "annexAClauses": ["A.8.1", "A.8.7"],
+    "rationale": "Endpoint protection measures map to User Endpoint Devices (A.8.1) and Protection Against Malware (A.8.7)."
+  },
+  {
+    "mitreMitigationId": "M1028",
+    "mitreMitigationName": "Operating System Configuration",
+    "annexAClauses": ["A.8.9"],
+    "rationale": "Configuration Management (A.8.9) covers secure baseline configurations for operating systems."
+  },
+  {
+    "mitreMitigationId": "M1019",
+    "mitreMitigationName": "Threat Intelligence Program",
+    "annexAClauses": ["A.5.7"],
+    "rationale": "Threat Intelligence (A.5.7) is the direct ISO 27001:2022 control for establishing and maintaining threat intelligence."
+  },
+  {
+    "mitreMitigationId": "M1053",
+    "mitreMitigationName": "Data Backup",
+    "annexAClauses": ["A.8.13"],
+    "rationale": "Information Backup (A.8.13) is the direct ISO 27001 control for data backup procedures."
+  },
+  {
+    "mitreMitigationId": "M1029",
+    "mitreMitigationName": "Remote Access Management",
+    "annexAClauses": ["A.6.7", "A.8.1"],
+    "rationale": "Remote Working (A.6.7) and User Endpoint Devices (A.8.1) map to managing secure remote access."
+  },
+  {
+    "mitreMitigationId": "M1049",
+    "mitreMitigationName": "Antivirus/Antimalware",
+    "annexAClauses": ["A.8.8"],
+    "rationale": "Management of Technical Vulnerabilities (A.8.8) covers scanning and remediation of vulnerabilities."
+  },
+  {
+    "mitreMitigationId": "M1043",
+    "mitreMitigationName": "Credential Access Protection",
+    "annexAClauses": ["A.8.5", "A.8.24"],
+    "rationale": "Secure Authentication (A.8.5) and Use of Cryptography (A.8.24) protect credential access."
+  },
+  {
+    "mitreMitigationId": "M1032",
+    "mitreMitigationName": "Multi-factor Authentication",
+    "annexAClauses": ["A.8.5"],
+    "rationale": "Secure Authentication (A.8.5) encompasses MFA as a primary method for verifying identity."
+  },
+  {
+    "mitreMitigationId": "M1020",
+    "mitreMitigationName": "SSL/TLS Inspection",
+    "annexAClauses": ["A.8.20", "A.8.24"],
+    "rationale": "Network traffic inspection and cryptography controls in Networks Security (A.8.20) and Use of Cryptography (A.8.24)."
+  },
+  {
+    "mitreMitigationId": "M1042",
+    "mitreMitigationName": "Disable or Remove Feature or Program",
+    "annexAClauses": ["A.8.9", "A.8.1"],
+    "rationale": "Configuration Management (A.8.9) covers disabling unnecessary services and features on User Endpoint Devices (A.8.1)."
+  },
+  {
+    "mitreMitigationId": "M1048",
+    "mitreMitigationName": "Application Isolation and Sandboxing",
+    "annexAClauses": ["A.8.25", "A.8.27"],
+    "rationale": "Secure Development Life Cycle (A.8.25) and Secure System Architecture (A.8.27) support application isolation."
+  },
+  {
+    "mitreMitigationId": "M1034",
+    "mitreMitigationName": "Limit Software Installation",
+    "annexAClauses": ["A.8.19", "A.8.1"],
+    "rationale": "Installation of Software on Operational Systems (A.8.19) controls which software can be installed on User Endpoint Devices (A.8.1)."
+  },
+  {
+    "mitreMitigationId": "M1024",
+    "mitreMitigationName": "Restrict Registry Permissions",
+    "annexAClauses": ["A.8.3", "A.8.9"],
+    "rationale": "Information Access Restriction (A.8.3) and Configuration Management (A.8.9) cover restricting system-level access."
+  },
+  {
+    "mitreMitigationId": "M1027",
+    "mitreMitigationName": "Public Key Infrastructure",
+    "annexAClauses": ["A.8.24"],
+    "rationale": "Use of Cryptography (A.8.24) covers PKI for digital certificates and encryption key management."
+  },
+  {
+    "mitreMitigationId": "M1015",
+    "mitreMitigationName": "Active Directory Configuration",
+    "annexAClauses": ["A.5.16", "A.5.18", "A.8.2"],
+    "rationale": "Identity Management (A.5.16), Access Rights (A.5.18), and Privileged Access Rights (A.8.2) cover directory service security."
+  },
+  {
+    "mitreMitigationId": "M1016",
+    "mitreMitigationName": "Vulnerability Scanning",
+    "annexAClauses": ["A.8.8"],
+    "rationale": "Management of Technical Vulnerabilities (A.8.8) requires regular vulnerability scanning."
+  },
+  {
+    "mitreMitigationId": "M1036",
+    "mitreMitigationName": "Account Use Policies",
+    "annexAClauses": ["A.5.16", "A.5.18"],
+    "rationale": "Identity Management (A.5.16) and Access Rights (A.5.18) define policies around account usage and access."
+  },
+  {
+    "mitreMitigationId": "M1050",
+    "mitreMitigationName": "Exploit Protection",
+    "annexAClauses": ["A.8.8", "A.8.7"],
+    "rationale": "Management of Technical Vulnerabilities (A.8.8) and Protection Against Malware (A.8.7) provide exploit mitigation."
+  },
+  {
+    "mitreMitigationId": "M1035",
+    "mitreMitigationName": "Limit Access to Resource Over Network",
+    "annexAClauses": ["A.8.20", "A.8.22"],
+    "rationale": "Networks Security (A.8.20) and Segregation of Networks (A.8.22) limit resource access across the network."
+  },
+  {
+    "mitreMitigationId": "M1052",
+    "mitreMitigationName": "User Account Control",
+    "annexAClauses": ["A.8.2", "A.5.18"],
+    "rationale": "Privileged Access Rights (A.8.2) and Access Rights (A.5.18) map to UAC and least-privilege principles."
+  }
+]

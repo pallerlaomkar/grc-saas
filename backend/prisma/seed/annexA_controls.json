@@ -1,0 +1,560 @@
+[
+  {
+    "clauseRef": "A.5.1",
+    "title": "Policies for information security",
+    "objectiveText": "Define and approve a set of information security policies that are communicated to all relevant personnel and stakeholders.",
+    "theme": "ORGANISATIONAL"
+  },
+  {
+    "clauseRef": "A.5.2",
+    "title": "Information security roles and responsibilities",
+    "objectiveText": "Assign and communicate information security responsibilities to designated individuals or roles within the organisation.",
+    "theme": "ORGANISATIONAL"
+  },
+  {
+    "clauseRef": "A.5.3",
+    "title": "Segregation of duties",
+    "objectiveText": "Separate conflicting duties and areas of responsibility to reduce opportunities for unauthorised or unintentional modification or misuse of assets.",
+    "theme": "ORGANISATIONAL"
+  },
+  {
+    "clauseRef": "A.5.4",
+    "title": "Management responsibilities",
+    "objectiveText": "Ensure management demonstrates leadership and commitment to information security by directing, reviewing, and enforcing security policies.",
+    "theme": "ORGANISATIONAL"
+  },
+  {
+    "clauseRef": "A.5.5",
+    "title": "Contact with authorities",
+    "objectiveText": "Establish and maintain appropriate contacts with relevant regulatory, law enforcement, and other governmental authorities.",
+    "theme": "ORGANISATIONAL"
+  },
+  {
+    "clauseRef": "A.5.6",
+    "title": "Contact with special interest groups",
+    "objectiveText": "Maintain appropriate contacts with special interest groups, professional associations, and security forums to stay informed of best practices and threats.",
+    "theme": "ORGANISATIONAL"
+  },
+  {
+    "clauseRef": "A.5.7",
+    "title": "Threat intelligence",
+    "objectiveText": "Collect, analyse, and disseminate threat intelligence information to enable proactive defence against information security threats.",
+    "theme": "ORGANISATIONAL"
+  },
+  {
+    "clauseRef": "A.5.8",
+    "title": "Information security in project management",
+    "objectiveText": "Integrate information security considerations into project management methodologies and activities throughout the project lifecycle.",
+    "theme": "ORGANISATIONAL"
+  },
+  {
+    "clauseRef": "A.5.9",
+    "title": "Inventory of information and other associated assets",
+    "objectiveText": "Maintain an inventory of information assets and other associated assets to ensure their identification, classification, and protection.",
+    "theme": "ORGANISATIONAL"
+  },
+  {
+    "clauseRef": "A.5.10",
+    "title": "Acceptable use of information and other associated assets",
+    "objectiveText": "Define, document, and communicate rules for the acceptable use of information and other associated assets.",
+    "theme": "ORGANISATIONAL"
+  },
+  {
+    "clauseRef": "A.5.11",
+    "title": "Return of assets",
+    "objectiveText": "Ensure that personnel and external parties return all organisational assets in their possession upon termination of employment, contract, or agreement.",
+    "theme": "ORGANISATIONAL"
+  },
+  {
+    "clauseRef": "A.5.12",
+    "title": "Classification of information",
+    "objectiveText": "Classify information according to its sensitivity, criticality, and legal or regulatory requirements to ensure appropriate levels of protection.",
+    "theme": "ORGANISATIONAL"
+  },
+  {
+    "clauseRef": "A.5.13",
+    "title": "Labelling of information",
+    "objectiveText": "Implement a consistent set of procedures for labelling information assets according to their classification level.",
+    "theme": "ORGANISATIONAL"
+  },
+  {
+    "clauseRef": "A.5.14",
+    "title": "Information transfer",
+    "objectiveText": "Establish policies, procedures, and controls to protect information during transfer within and between organisations.",
+    "theme": "ORGANISATIONAL"
+  },
+  {
+    "clauseRef": "A.5.15",
+    "title": "Access control",
+    "objectiveText": "Control access to information and other associated assets based on business and information security requirements.",
+    "theme": "ORGANISATIONAL"
+  },
+  {
+    "clauseRef": "A.5.16",
+    "title": "Identity management",
+    "objectiveText": "Manage the complete lifecycle of user identities, including registration, provisioning, maintenance, and de-provisioning.",
+    "theme": "ORGANISATIONAL"
+  },
+  {
+    "clauseRef": "A.5.17",
+    "title": "Authentication information",
+    "objectiveText": "Define and enforce rules for the allocation, handling, and management of authentication information to verify user identities.",
+    "theme": "ORGANISATIONAL"
+  },
+  {
+    "clauseRef": "A.5.18",
+    "title": "Access rights",
+    "objectiveText": "Establish, document, review, and modify access rights for users and entities based on the principle of least privilege.",
+    "theme": "ORGANISATIONAL"
+  },
+  {
+    "clauseRef": "A.5.19",
+    "title": "Information security in supplier relationships",
+    "objectiveText": "Define and enforce information security requirements to protect organisational assets that are accessible by or exposed to suppliers.",
+    "theme": "ORGANISATIONAL"
+  },
+  {
+    "clauseRef": "A.5.20",
+    "title": "Addressing information security within supplier agreements",
+    "objectiveText": "Establish and document information security requirements in agreements with each supplier that may access, process, or manage organisational information.",
+    "theme": "ORGANISATIONAL"
+  },
+  {
+    "clauseRef": "A.5.21",
+    "title": "Managing information security in the ICT supply chain",
+    "objectiveText": "Identify, assess, and manage information security risks associated with the ICT products and services supply chain.",
+    "theme": "ORGANISATIONAL"
+  },
+  {
+    "clauseRef": "A.5.22",
+    "title": "Monitoring, review and change management of supplier services",
+    "objectiveText": "Monitor, review, and audit supplier service delivery and manage changes to supplier services to maintain agreed-upon information security levels.",
+    "theme": "ORGANISATIONAL"
+  },
+  {
+    "clauseRef": "A.5.23",
+    "title": "Information security for use of cloud services",
+    "objectiveText": "Establish and enforce policies and controls for the acquisition, use, management, and exit of cloud services to protect organisational information.",
+    "theme": "ORGANISATIONAL"
+  },
+  {
+    "clauseRef": "A.5.24",
+    "title": "Information security incident management planning and preparation",
+    "objectiveText": "Plan, prepare, and establish processes for effective detection, reporting, assessment, and response to information security incidents.",
+    "theme": "ORGANISATIONAL"
+  },
+  {
+    "clauseRef": "A.5.25",
+    "title": "Assessment and decision on information security events",
+    "objectiveText": "Assess information security events and determine whether they should be classified as information security incidents requiring response.",
+    "theme": "ORGANISATIONAL"
+  },
+  {
+    "clauseRef": "A.5.26",
+    "title": "Response to information security incidents",
+    "objectiveText": "Respond to information security incidents promptly and effectively in accordance with documented procedures to contain and remediate impacts.",
+    "theme": "ORGANISATIONAL"
+  },
+  {
+    "clauseRef": "A.5.27",
+    "title": "Learning from information security incidents",
+    "objectiveText": "Analyse information security incidents to identify root causes and derive lessons learned to improve the overall security posture.",
+    "theme": "ORGANISATIONAL"
+  },
+  {
+    "clauseRef": "A.5.28",
+    "title": "Collection of evidence",
+    "objectiveText": "Establish and implement procedures for the identification, collection, acquisition, and preservation of evidence related to information security incidents.",
+    "theme": "ORGANISATIONAL"
+  },
+  {
+    "clauseRef": "A.5.29",
+    "title": "Information security during disruption",
+    "objectiveText": "Plan and prepare to maintain an appropriate level of information security during periods of disruption to normal business operations.",
+    "theme": "ORGANISATIONAL"
+  },
+  {
+    "clauseRef": "A.5.30",
+    "title": "ICT readiness for business continuity",
+    "objectiveText": "Ensure the availability of ICT systems and services to support business continuity objectives during and after disruptive incidents.",
+    "theme": "ORGANISATIONAL"
+  },
+  {
+    "clauseRef": "A.5.31",
+    "title": "Legal, statutory, regulatory and contractual requirements",
+    "objectiveText": "Identify, document, and comply with legal, statutory, regulatory, and contractual obligations relevant to information security.",
+    "theme": "ORGANISATIONAL"
+  },
+  {
+    "clauseRef": "A.5.32",
+    "title": "Intellectual property rights",
+    "objectiveText": "Establish and maintain appropriate procedures to protect intellectual property rights and respect the intellectual property of others.",
+    "theme": "ORGANISATIONAL"
+  },
+  {
+    "clauseRef": "A.5.33",
+    "title": "Protection of records",
+    "objectiveText": "Protect records against loss, destruction, falsification, unauthorised access, and unauthorised disclosure in accordance with legal and regulatory requirements.",
+    "theme": "ORGANISATIONAL"
+  },
+  {
+    "clauseRef": "A.5.34",
+    "title": "Privacy and protection of PII",
+    "objectiveText": "Identify and fulfil privacy and personally identifiable information protection requirements in accordance with applicable laws and regulations.",
+    "theme": "ORGANISATIONAL"
+  },
+  {
+    "clauseRef": "A.5.35",
+    "title": "Independent review of information security",
+    "objectiveText": "Conduct independent reviews of the organisation's approach to managing information security and its implementation at planned intervals.",
+    "theme": "ORGANISATIONAL"
+  },
+  {
+    "clauseRef": "A.5.36",
+    "title": "Compliance with policies, rules and standards for information security",
+    "objectiveText": "Ensure that personnel and processes comply with organisational information security policies, rules, and standards.",
+    "theme": "ORGANISATIONAL"
+  },
+  {
+    "clauseRef": "A.5.37",
+    "title": "Documented operating procedures",
+    "objectiveText": "Document and maintain operating procedures for information processing facilities to ensure correct and secure operation.",
+    "theme": "ORGANISATIONAL"
+  },
+  {
+    "clauseRef": "A.6.1",
+    "title": "Screening",
+    "objectiveText": "Conduct background verification checks on all candidates for employment and contractors prior to granting access to organisational assets.",
+    "theme": "PEOPLE"
+  },
+  {
+    "clauseRef": "A.6.2",
+    "title": "Terms and conditions of employment",
+    "objectiveText": "Include information security roles, responsibilities, and expectations in the terms and conditions of employment contracts.",
+    "theme": "PEOPLE"
+  },
+  {
+    "clauseRef": "A.6.3",
+    "title": "Information security awareness, education and training",
+    "objectiveText": "Provide ongoing information security awareness, education, and training to all personnel to equip them with the knowledge to fulfil their security responsibilities.",
+    "theme": "PEOPLE"
+  },
+  {
+    "clauseRef": "A.6.4",
+    "title": "Disciplinary process",
+    "objectiveText": "Establish and communicate a formal disciplinary process for personnel who have committed information security breaches or violations.",
+    "theme": "PEOPLE"
+  },
+  {
+    "clauseRef": "A.6.5",
+    "title": "Responsibilities after termination or change of employment",
+    "objectiveText": "Define and enforce information security responsibilities and duties that remain valid after termination or change of employment.",
+    "theme": "PEOPLE"
+  },
+  {
+    "clauseRef": "A.6.6",
+    "title": "Confidentiality or non-disclosure agreements",
+    "objectiveText": "Require personnel and relevant external parties to sign confidentiality or non-disclosure agreements protecting organisational information.",
+    "theme": "PEOPLE"
+  },
+  {
+    "clauseRef": "A.6.7",
+    "title": "Remote working",
+    "objectiveText": "Establish and enforce security controls and policies to protect information accessed, processed, or stored at remote working locations.",
+    "theme": "PEOPLE"
+  },
+  {
+    "clauseRef": "A.6.8",
+    "title": "Information security incident reporting",
+    "objectiveText": "Establish a mechanism for personnel to report observed or suspected information security incidents through a timely and accessible channel.",
+    "theme": "PEOPLE"
+  },
+  {
+    "clauseRef": "A.7.1",
+    "title": "Physical security perimeters",
+    "objectiveText": "Define and implement physical security perimeters to protect areas that contain information and other associated assets.",
+    "theme": "PHYSICAL"
+  },
+  {
+    "clauseRef": "A.7.2",
+    "title": "Physical entry controls",
+    "objectiveText": "Control physical access to secure areas and facilities using appropriate entry controls and authentication mechanisms.",
+    "theme": "PHYSICAL"
+  },
+  {
+    "clauseRef": "A.7.3",
+    "title": "Securing offices, rooms and facilities",
+    "objectiveText": "Design and apply physical security measures to offices, rooms, and facilities to prevent unauthorised access and damage.",
+    "theme": "PHYSICAL"
+  },
+  {
+    "clauseRef": "A.7.4",
+    "title": "Physical security monitoring",
+    "objectiveText": "Continuously monitor physical premises for unauthorised access, intrusion, and suspicious activity using detection and surveillance systems.",
+    "theme": "PHYSICAL"
+  },
+  {
+    "clauseRef": "A.7.5",
+    "title": "Protecting against physical and environmental threats",
+    "objectiveText": "Protect physical assets and facilities against natural disasters, environmental hazards, and intentional physical threats.",
+    "theme": "PHYSICAL"
+  },
+  {
+    "clauseRef": "A.7.6",
+    "title": "Working in secure areas",
+    "objectiveText": "Design and implement procedures and controls for personnel working in secure areas to maintain ongoing protection of assets.",
+    "theme": "PHYSICAL"
+  },
+  {
+    "clauseRef": "A.7.7",
+    "title": "Clear desk and clear screen",
+    "objectiveText": "Adopt clear desk and clear screen policies to reduce risks of unauthorised access, loss of, or damage to information during and outside working hours.",
+    "theme": "PHYSICAL"
+  },
+  {
+    "clauseRef": "A.7.8",
+    "title": "Equipment siting and protection",
+    "objectiveText": "Site and protect equipment to reduce risks from environmental threats, hazards, and unauthorised access.",
+    "theme": "PHYSICAL"
+  },
+  {
+    "clauseRef": "A.7.9",
+    "title": "Security of assets off-premises",
+    "objectiveText": "Apply protective controls to organisational assets located off-premises, taking into account the different risks of working outside the organisation's premises.",
+    "theme": "PHYSICAL"
+  },
+  {
+    "clauseRef": "A.7.10",
+    "title": "Storage media",
+    "objectiveText": "Manage the lifecycle of storage media including acquisition, use, transportation, and disposal to prevent unauthorised disclosure or damage.",
+    "theme": "PHYSICAL"
+  },
+  {
+    "clauseRef": "A.7.11",
+    "title": "Supporting utilities",
+    "objectiveText": "Protect supporting utilities such as electrical power, telecommunications, and water supply from interruption or failure.",
+    "theme": "PHYSICAL"
+  },
+  {
+    "clauseRef": "A.7.12",
+    "title": "Cable security",
+    "objectiveText": "Protect power, data, and telecommunications cables carrying data or supporting information services from interception, interference, or damage.",
+    "theme": "PHYSICAL"
+  },
+  {
+    "clauseRef": "A.7.13",
+    "title": "Equipment maintenance",
+    "objectiveText": "Maintain equipment to ensure its continued availability, integrity, and confidentiality in accordance with manufacturer specifications and security requirements.",
+    "theme": "PHYSICAL"
+  },
+  {
+    "clauseRef": "A.7.14",
+    "title": "Secure disposal or re-use of equipment",
+    "objectiveText": "Verify that equipment containing storage media is securely disposed of or sanitised before re-use to prevent unauthorised information recovery.",
+    "theme": "PHYSICAL"
+  },
+  {
+    "clauseRef": "A.8.1",
+    "title": "User endpoint devices",
+    "objectiveText": "Secure end-user devices that connect to and process organisational information to protect against unauthorised access and malware.",
+    "theme": "TECHNOLOGICAL"
+  },
+  {
+    "clauseRef": "A.8.2",
+    "title": "Privileged access rights",
+    "objectiveText": "Restrict and manage the allocation and use of privileged access rights to prevent unauthorised access to critical systems and data.",
+    "theme": "TECHNOLOGICAL"
+  },
+  {
+    "clauseRef": "A.8.3",
+    "title": "Information access restriction",
+    "objectiveText": "Restrict access to information and application system functions in accordance with the established access control policy.",
+    "theme": "TECHNOLOGICAL"
+  },
+  {
+    "clauseRef": "A.8.4",
+    "title": "Access to source code",
+    "objectiveText": "Restrict and control access to program source code, development tools, and libraries to prevent the introduction of vulnerabilities and unauthorised changes.",
+    "theme": "TECHNOLOGICAL"
+  },
+  {
+    "clauseRef": "A.8.5",
+    "title": "Secure authentication",
+    "objectiveText": "Implement secure authentication technologies and methods to reliably verify user identities and protect authentication mechanisms from compromise.",
+    "theme": "TECHNOLOGICAL"
+  },
+  {
+    "clauseRef": "A.8.6",
+    "title": "Capacity management",
+    "objectiveText": "Monitor and adjust the capacity of information processing facilities to ensure adequate performance and availability to meet business requirements.",
+    "theme": "TECHNOLOGICAL"
+  },
+  {
+    "clauseRef": "A.8.7",
+    "title": "Protection against malware",
+    "objectiveText": "Implement detection, prevention, and recovery controls to protect systems and users against malware, including malicious code and software.",
+    "theme": "TECHNOLOGICAL"
+  },
+  {
+    "clauseRef": "A.8.8",
+    "title": "Management of technical vulnerabilities",
+    "objectiveText": "Identify, evaluate, and remediate technical vulnerabilities in information systems in a timely manner to reduce exploitation risk.",
+    "theme": "TECHNOLOGICAL"
+  },
+  {
+    "clauseRef": "A.8.9",
+    "title": "Configuration management",
+    "objectiveText": "Establish and maintain secure baseline configurations for hardware, software, and network devices throughout their lifecycle.",
+    "theme": "TECHNOLOGICAL"
+  },
+  {
+    "clauseRef": "A.8.10",
+    "title": "Information deletion",
+    "objectiveText": "Delete information assets when no longer required in accordance with legal, regulatory, and organisational retention policies to prevent unnecessary exposure.",
+    "theme": "TECHNOLOGICAL"
+  },
+  {
+    "clauseRef": "A.8.11",
+    "title": "Data masking",
+    "objectiveText": "Apply data masking techniques to obscure sensitive information in non-production environments and when shared with unauthorised parties.",
+    "theme": "TECHNOLOGICAL"
+  },
+  {
+    "clauseRef": "A.8.12",
+    "title": "Data leakage prevention",
+    "objectiveText": "Implement technical controls to monitor and prevent the unauthorised disclosure or exfiltration of sensitive information across systems and networks.",
+    "theme": "TECHNOLOGICAL"
+  },
+  {
+    "clauseRef": "A.8.13",
+    "title": "Information backup",
+    "objectiveText": "Maintain regularly tested backup copies of information, software, and system configurations to enable recovery following loss or corruption.",
+    "theme": "TECHNOLOGICAL"
+  },
+  {
+    "clauseRef": "A.8.14",
+    "title": "Redundancy of information processing facilities",
+    "objectiveText": "Implement redundancy for information processing facilities to ensure continued availability and meet business continuity requirements.",
+    "theme": "TECHNOLOGICAL"
+  },
+  {
+    "clauseRef": "A.8.15",
+    "title": "Logging",
+    "objectiveText": "Generate, record, and store audit logs recording user activities, exceptions, faults, and information security events for analysis and investigation.",
+    "theme": "TECHNOLOGICAL"
+  },
+  {
+    "clauseRef": "A.8.16",
+    "title": "Monitoring activities",
+    "objectiveText": "Monitor systems, networks, and user activities for anomalous behaviour and information security incidents to enable timely detection and response.",
+    "theme": "TECHNOLOGICAL"
+  },
+  {
+    "clauseRef": "A.8.17",
+    "title": "Clock synchronisation",
+    "objectiveText": "Synchronise system clocks across the organisation to a single reference time source to ensure accurate and reliable audit log timestamps.",
+    "theme": "TECHNOLOGICAL"
+  },
+  {
+    "clauseRef": "A.8.18",
+    "title": "Use of privileged utility programs",
+    "objectiveText": "Restrict and control the use of utility programs that could potentially override system and application controls to prevent misuse.",
+    "theme": "TECHNOLOGICAL"
+  },
+  {
+    "clauseRef": "A.8.19",
+    "title": "Installation of software on operational systems",
+    "objectiveText": "Establish and enforce procedures for the controlled installation of software on operational systems to prevent unauthorised or malicious changes.",
+    "theme": "TECHNOLOGICAL"
+  },
+  {
+    "clauseRef": "A.8.20",
+    "title": "Networks security",
+    "objectiveText": "Secure networks and network devices to protect information in transit and defend against network-based attacks.",
+    "theme": "TECHNOLOGICAL"
+  },
+  {
+    "clauseRef": "A.8.21",
+    "title": "Security of network services",
+    "objectiveText": "Identify, define, and enforce security mechanisms, service levels, and management requirements for network services.",
+    "theme": "TECHNOLOGICAL"
+  },
+  {
+    "clauseRef": "A.8.22",
+    "title": "Segregation of networks",
+    "objectiveText": "Segregate networks into distinct security zones based on the trust level, sensitivity, and criticality of the information assets they handle.",
+    "theme": "TECHNOLOGICAL"
+  },
+  {
+    "clauseRef": "A.8.23",
+    "title": "Web filtering",
+    "objectiveText": "Implement web filtering controls to reduce exposure to malicious or inappropriate web content and enforce acceptable internet use policies.",
+    "theme": "TECHNOLOGICAL"
+  },
+  {
+    "clauseRef": "A.8.24",
+    "title": "Use of cryptography",
+    "objectiveText": "Define and implement cryptographic controls, including encryption and key management, to protect the confidentiality, integrity, and authenticity of information.",
+    "theme": "TECHNOLOGICAL"
+  },
+  {
+    "clauseRef": "A.8.25",
+    "title": "Secure development life cycle",
+    "objectiveText": "Integrate security into every phase of the software development life cycle to ensure that applications are designed, developed, and deployed securely.",
+    "theme": "TECHNOLOGICAL"
+  },
+  {
+    "clauseRef": "A.8.26",
+    "title": "Application security requirements",
+    "objectiveText": "Define and document information security requirements for applications before development or acquisition to address risks early.",
+    "theme": "TECHNOLOGICAL"
+  },
+  {
+    "clauseRef": "A.8.27",
+    "title": "Secure system architecture and engineering principles",
+    "objectiveText": "Apply secure system architecture and engineering principles throughout the design and implementation of information systems.",
+    "theme": "TECHNOLOGICAL"
+  },
+  {
+    "clauseRef": "A.8.28",
+    "title": "Secure coding",
+    "objectiveText": "Establish and enforce secure coding practices, guidelines, and standards to prevent the introduction of vulnerabilities in software.",
+    "theme": "TECHNOLOGICAL"
+  },
+  {
+    "clauseRef": "A.8.29",
+    "title": "Security testing in development and acceptance",
+    "objectiveText": "Conduct security testing, including vulnerability scanning and penetration testing, during development and acceptance phases to identify and remediate flaws.",
+    "theme": "TECHNOLOGICAL"
+  },
+  {
+    "clauseRef": "A.8.30",
+    "title": "Outsourced development",
+    "objectiveText": "Oversee and verify that outsourced development activities meet the organisation's information security requirements and secure development standards.",
+    "theme": "TECHNOLOGICAL"
+  },
+  {
+    "clauseRef": "A.8.31",
+    "title": "Separation of development, test and production environments",
+    "objectiveText": "Separate development, testing, and production environments to reduce risks of unauthorised changes or access to operational systems and data.",
+    "theme": "TECHNOLOGICAL"
+  },
+  {
+    "clauseRef": "A.8.32",
+    "title": "Change management",
+    "objectiveText": "Apply a formal change management process to control and review changes to information processing facilities, systems, and software.",
+    "theme": "TECHNOLOGICAL"
+  },
+  {
+    "clauseRef": "A.8.33",
+    "title": "Test information",
+    "objectiveText": "Select, protect, and manage test data appropriately, avoiding the use of production personal or sensitive information in test environments.",
+    "theme": "TECHNOLOGICAL"
+  },
+  {
+    "clauseRef": "A.8.34",
+    "title": "Protection of information systems during audit testing",
+    "objectiveText": "Plan and supervise audit tests and other assurance activities on operational systems to minimise the risk of disruption or data compromise.",
+    "theme": "TECHNOLOGICAL"
+  }
+]
