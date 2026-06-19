@@ -8,8 +8,8 @@ const prisma = new PrismaClient();
 async function main() {
   console.log('Seeding database...');
 
-  if ((await prisma.framework.count()) > 0) {
-    console.log('Framework already seeded, skipping.');
+  if ((await prisma.user.count()) > 0) {
+    console.log('Admin user already exists, skipping seed.');
     return;
   }
 
